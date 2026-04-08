@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/kang9/.claude -name *.json -type f)",
+      "Bash(wc -l /c/Users/kang9/.claude/projects/D--harness/*.jsonl)",
+      "Bash(python3 -m json.tool)",
+      "Bash(python3 -c \"import sys, json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\({k: type\\(v\\).__name__ for k,v in d.items\\(\\)}, indent=2\\)\\)\")",
+      "Bash(xargs wc:*)",
+      "Bash(__NEW_LINE_b087ec3955d22d88__ for:*)",
+      "Bash(do grep:*)",
+      "Read(//e/Claude Token Visible Wdiget/**)",
+      "Bash(python3:*)",
+      "Bash(find /c/Users/kang9/.claude/projects -name *.json -type f)",
+      "Bash(for f:*)",
+      "Bash(do head:*)",
+      "Bash(break)",
+      "Bash(done)",
+      "Bash(python -c \":*)",
+      "Bash(ls \"C:/Users/kang9/.claude/projects/D--PanicRoom/\"*.jsonl)",
+      "WebSearch",
+      "Bash(pip install:*)",
+      "Bash(cmd /c where claude)",
+      "Bash(cmd /c \"where claude\")",
+      "Bash(find C:/Users/kang9/AppData/Local/Programs -name claude*)",
+      "Bash(head -5 find C:/Users/kang9/AppData/Roaming -name claude* -maxdepth 4)",
+      "Bash(find C:/Users/kang9/AppData/Roaming/Claude -name Cookies -o -name *.sqlite)",
+      "Bash(grep -v '^\\\\s*$')"
+    ]
+  }
+}

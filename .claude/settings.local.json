@@ -24,7 +24,8 @@
       "Bash(find C:/Users/kang9/AppData/Local/Programs -name claude*)",
       "Bash(head -5 find C:/Users/kang9/AppData/Roaming -name claude* -maxdepth 4)",
       "Bash(find C:/Users/kang9/AppData/Roaming/Claude -name Cookies -o -name *.sqlite)",
-      "Bash(grep -v '^\\\\s*$')"
+      "Bash(grep -v '^\\\\s*$')",
+      "Bash(python3 -c \":*)"
     ]
   }
 }

@@ -78,8 +78,8 @@ def collect_all():
 
 
 def _sum_tokens(records):
-    return sum(r["in"] + r["out"] + r["cache_read"] + r["cache_create"]
-               for r in records)
+    # cache_read는 한도 계산에 포함되지 않음 (Claude.ai 웹 기준)
+    return sum(r["in"] + r["out"] + r["cache_create"] for r in records)
 
 
 def get_session_window(all_records):
@@ -176,8 +176,8 @@ class ClaudeWidget:
         self.root.attributes("-alpha", 0.96)
         self.root.overrideredirect(False)
 
-        self.session_limit = tk.DoubleVar(value=4.7)
-        self.weekly_limit  = tk.DoubleVar(value=20.4)
+        self.session_limit = tk.DoubleVar(value=1.25)
+        self.weekly_limit  = tk.DoubleVar(value=3.27)
         self._drag_x = 0
         self._drag_y = 0
         self._debounce_id = None
